@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "org.regrv.pstore.composeApp-mergeDebugResources-63:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "/home/peon/.gradle/caches/8.13/transforms/d911c297816c3cf300e97da372f0a605/transformed/appcompat-1.7.1/res/values-h720dp-v13/values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}

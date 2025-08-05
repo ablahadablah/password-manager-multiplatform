@@ -1,0 +1,430 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:2:1-23:12
+INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:2:1-23:12
+INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:2:1-23:12
+INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:2:1-23:12
+MERGED from [io.insert-koin:koin-compose-viewmodel-navigation-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/c6b4f2c42c10c0ed8eec5533d18e1513/transformed/koin-compose-viewmodel-navigation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/6bfe1e6df93ec710b4efdac09e69e09b/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-compose-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/8c097e336688ff2dcbe3b0712bb7133e/transformed/koin-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/c67d3f60e5783d9ba8761351eefa8a4c/transformed/koin-android-4.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/peon/.gradle/caches/8.13/transforms/8872bfa6cc3dc7e7cb0194dbcd907fcb/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/peon/.gradle/caches/8.13/transforms/d911c297816c3cf300e97da372f0a605/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.8.8] /home/peon/.gradle/caches/8.13/transforms/3e23cb8f6206752eafee38fcdd28051e/transformed/fragment-1.8.8/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment-ktx:1.8.8] /home/peon/.gradle/caches/8.13/transforms/bf44005feda3f32a73a371428293a88b/transformed/fragment-ktx-1.8.8/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e3641b7803cf1fb6fc32cf4b237cb8bb/transformed/navigation-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/0506bb2dc2d758ebc4d4bf9f87ec8853/transformed/navigation-common-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/c4c60a3d30b7189c3ebe352949ee9583/transformed/navigation-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.1] /home/peon/.gradle/caches/8.13/transforms/7e2e9f8ecc5fc40507da210156e9aac7/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:2:1-16:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/peon/.gradle/caches/8.13/transforms/7dcfd63e538442eb3fde89f3e510df40/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/peon/.gradle/caches/8.13/transforms/d2df68ef07eb5ebbb91616c2ca5d8e7d/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [org.jetbrains.compose.components:components-ui-tooling-preview-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e0a70e760a920b350816e4f410cb89c7/transformed/library-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e3851e14e36f1587f8e246becf87d22d/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/72669e7f74db630cb2cd4c70ed0c3964/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/75f225ffbf2497d903b47ce555e089ea/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/9cd022aabd58c57b0835f2de3207a06d/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/9dab2ce54e6454159d61edf0e5ff6807/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.8.2] /home/peon/.gradle/caches/8.13/transforms/325f6e2ce79baa5ff418a02e46f55ca6/transformed/ui-backhandler-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e2d19391d12df0d6eda87fb5daaa04d1/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/1c68c82143c4e281efdaa1a5d2ed2c4d/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/ffd28d005552ff9e64e447bd1411ee7f/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/b98eaa50d208fd5012ebbc07d7033a1c/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/57c03e81e0aa4382a243ef9898ba4b25/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/f8b2c81919b2ba1081791b56cd363f95/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/58527ebf5e9022a0b8860d337bac9e1f/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/760dc1bf703cb8c155fd26a3ac1f2b42/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material:1.0.0] /home/peon/.gradle/caches/8.13/transforms/fc953ad69d1245a1d419f3c53d71ba97/transformed/material-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/peon/.gradle/caches/8.13/transforms/38579e1db526e04d064a35b56ee7073b/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/9973b06611975190f57e7e90b894e63e/transformed/koin-core-viewmodel-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] /home/peon/.gradle/caches/8.13/transforms/2cfa665a776f0a6e272a0e2969d2bcad/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/peon/.gradle/caches/8.13/transforms/02e91d12d7956a3a97292165c53335c7/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/peon/.gradle/caches/8.13/transforms/f94c242bd21488a71447e7a5525a818d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/peon/.gradle/caches/8.13/transforms/8520a8111b2e813a2ded99031e78658f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/peon/.gradle/caches/8.13/transforms/1408c330a62cb81fc7dde2d68a38a7f2/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /home/peon/.gradle/caches/8.13/transforms/1706bab26742132c41b0308dbcd17fb2/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/peon/.gradle/caches/8.13/transforms/40683bad0295d2dc9b0fe067e97029c2/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/peon/.gradle/caches/8.13/transforms/e60c0329c0ef4f8ccfe5018c0b3e5f57/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/peon/.gradle/caches/8.13/transforms/963f04320cea11ca56a803a95aa7b983/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/peon/.gradle/caches/8.13/transforms/e913e73262eef2cabda40a3a13b1ea62/transformed/savedstate-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/peon/.gradle/caches/8.13/transforms/eea338c020e78bb31be261f9d836ef6e/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/peon/.gradle/caches/8.13/transforms/b36a3688b6e6d6799ff6b82d2f632aaf/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/peon/.gradle/caches/8.13/transforms/1a8c432e2a5b83fcc748e32ca83cc8ce/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/peon/.gradle/caches/8.13/transforms/fdcfca642363711bfc3fba93c79eef85/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d8bf8a02c1334a4fad099ea754f7eb82/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d71fd5ff654c1c69778cf4f702003375/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d00e4f296516ad956304074f1d52bba2/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/371d10796b6651f6dbf577ac9f38e7b3/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e8a90a0a67ffd867a79be39defe825f7/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /home/peon/.gradle/caches/8.13/transforms/04e05012e722482214602e5359d540e5/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /home/peon/.gradle/caches/8.13/transforms/a50c18772e136a4f650a4ccb985296aa/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /home/peon/.gradle/caches/8.13/transforms/47b796894073d87f35497fa475d32aae/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e58c65448ec43c769be8e70f58815bde/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/118843042bdbc31eaa83336df10289f5/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/81dcf0325c5616aef71ac57302283913/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/aaab6ea7329f8eed1c3f13ebe59d3b51/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/peon/.gradle/caches/8.13/transforms/d5b4cc073eec0f31f7cc5e431d1de76b/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/peon/.gradle/caches/8.13/transforms/d3c6008573a88ae382fee23c7c9283d8/transformed/activity-compose-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/5791480ab8a8b6e1ab24e412cbcb51c9/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/b8f5895cc6ba07fb85d8fdb33d727c13/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/7ae7a9096b11acbd6cc34188ae668917/transformed/datastore-preferences-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/5a777ddfb0e9f35fed0c5f456eb4c021/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [app.cash.sqldelight:android-driver:2.1.0] /home/peon/.gradle/caches/8.13/transforms/5770d8a00e3d809a301349b8e48812c0/transformed/android-driver-2.1.0-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [:shared] /home/peon/junk/pj/pstore/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-android:2.5.1] /home/peon/.gradle/caches/8.13/transforms/2b9b2e6a0bf43890a05d6ef36eab40e3/transformed/sqlite-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.1] /home/peon/.gradle/caches/8.13/transforms/6007deef644f42a49fb2b869cbf46122/transformed/sqlite-framework-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/0122df44e225c46c425fcca08d75fc96/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/67f714389ee6e84961250be0af820924/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/peon/.gradle/caches/8.13/transforms/4995a14079f3591f2a4e79830840af64/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/peon/.gradle/caches/8.13/transforms/79859357bf35e630a38a7642e82ce079/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/peon/.gradle/caches/8.13/transforms/ca261e24f2e093fcc0de3fc204d00e79/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/peon/.gradle/caches/8.13/transforms/f9997437b3f1fdbf8ac2af0cd9e078bc/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/peon/.gradle/caches/8.13/transforms/54e890797615cb9a21b0a1972d7c6ca3/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/peon/.gradle/caches/8.13/transforms/32d7636963c88d5a3d754156a59317e6/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/peon/.gradle/caches/8.13/transforms/88de7977f3513a26fced0b2c5fc3878f/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/peon/.gradle/caches/8.13/transforms/aadae89d334cc3ff897a3103ed2522dc/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:2:11-69
+application
+ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:4:5-21:19
+INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:4:5-21:19
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:7:5-14:19
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:7:5-14:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/760dc1bf703cb8c155fd26a3ac1f2b42/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/760dc1bf703cb8c155fd26a3ac1f2b42/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/peon/.gradle/caches/8.13/transforms/ca261e24f2e093fcc0de3fc204d00e79/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/peon/.gradle/caches/8.13/transforms/ca261e24f2e093fcc0de3fc204d00e79/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/peon/.gradle/caches/8.13/transforms/f9997437b3f1fdbf8ac2af0cd9e078bc/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/peon/.gradle/caches/8.13/transforms/f9997437b3f1fdbf8ac2af0cd9e078bc/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:8:9-41
+	android:roundIcon
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:9:9-54
+	android:icon
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:7:9-43
+	android:allowBackup
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:11:9-72
+	android:name
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:6:9-38
+activity#org.regrv.pstore.MainActivity
+ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:12:9-20:20
+	android:exported
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:13:13-36
+	android:name
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:14:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:15:13-19:29
+action#android.intent.action.MAIN
+ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:16:17-69
+	android:name
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:16:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:18:17-77
+	android:name
+		ADDED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml:18:27-74
+uses-sdk
+INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml
+INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml
+MERGED from [io.insert-koin:koin-compose-viewmodel-navigation-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/c6b4f2c42c10c0ed8eec5533d18e1513/transformed/koin-compose-viewmodel-navigation-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-viewmodel-navigation-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/c6b4f2c42c10c0ed8eec5533d18e1513/transformed/koin-compose-viewmodel-navigation-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/6bfe1e6df93ec710b4efdac09e69e09b/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-viewmodel-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/6bfe1e6df93ec710b4efdac09e69e09b/transformed/koin-compose-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/8c097e336688ff2dcbe3b0712bb7133e/transformed/koin-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-compose-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/8c097e336688ff2dcbe3b0712bb7133e/transformed/koin-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/c67d3f60e5783d9ba8761351eefa8a4c/transformed/koin-android-4.1.0/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/c67d3f60e5783d9ba8761351eefa8a4c/transformed/koin-android-4.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/peon/.gradle/caches/8.13/transforms/8872bfa6cc3dc7e7cb0194dbcd907fcb/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/peon/.gradle/caches/8.13/transforms/8872bfa6cc3dc7e7cb0194dbcd907fcb/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/peon/.gradle/caches/8.13/transforms/d911c297816c3cf300e97da372f0a605/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/peon/.gradle/caches/8.13/transforms/d911c297816c3cf300e97da372f0a605/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.8] /home/peon/.gradle/caches/8.13/transforms/3e23cb8f6206752eafee38fcdd28051e/transformed/fragment-1.8.8/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.8] /home/peon/.gradle/caches/8.13/transforms/3e23cb8f6206752eafee38fcdd28051e/transformed/fragment-1.8.8/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.8] /home/peon/.gradle/caches/8.13/transforms/bf44005feda3f32a73a371428293a88b/transformed/fragment-ktx-1.8.8/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.8] /home/peon/.gradle/caches/8.13/transforms/bf44005feda3f32a73a371428293a88b/transformed/fragment-ktx-1.8.8/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e3641b7803cf1fb6fc32cf4b237cb8bb/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e3641b7803cf1fb6fc32cf4b237cb8bb/transformed/navigation-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/0506bb2dc2d758ebc4d4bf9f87ec8853/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/0506bb2dc2d758ebc4d4bf9f87ec8853/transformed/navigation-common-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/c4c60a3d30b7189c3ebe352949ee9583/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/c4c60a3d30b7189c3ebe352949ee9583/transformed/navigation-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.1] /home/peon/.gradle/caches/8.13/transforms/7e2e9f8ecc5fc40507da210156e9aac7/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /home/peon/.gradle/caches/8.13/transforms/7e2e9f8ecc5fc40507da210156e9aac7/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/peon/.gradle/caches/8.13/transforms/7dcfd63e538442eb3fde89f3e510df40/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /home/peon/.gradle/caches/8.13/transforms/7dcfd63e538442eb3fde89f3e510df40/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/peon/.gradle/caches/8.13/transforms/d2df68ef07eb5ebbb91616c2ca5d8e7d/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /home/peon/.gradle/caches/8.13/transforms/d2df68ef07eb5ebbb91616c2ca5d8e7d/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [org.jetbrains.compose.components:components-ui-tooling-preview-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e0a70e760a920b350816e4f410cb89c7/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.components:components-ui-tooling-preview-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e0a70e760a920b350816e4f410cb89c7/transformed/library-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e3851e14e36f1587f8e246becf87d22d/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e3851e14e36f1587f8e246becf87d22d/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/72669e7f74db630cb2cd4c70ed0c3964/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/72669e7f74db630cb2cd4c70ed0c3964/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/75f225ffbf2497d903b47ce555e089ea/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/75f225ffbf2497d903b47ce555e089ea/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/9cd022aabd58c57b0835f2de3207a06d/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/9cd022aabd58c57b0835f2de3207a06d/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/9dab2ce54e6454159d61edf0e5ff6807/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/9dab2ce54e6454159d61edf0e5ff6807/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.8.2] /home/peon/.gradle/caches/8.13/transforms/325f6e2ce79baa5ff418a02e46f55ca6/transformed/ui-backhandler-debug/AndroidManifest.xml:5:5-44
+MERGED from [org.jetbrains.compose.ui:ui-backhandler-android-debug:1.8.2] /home/peon/.gradle/caches/8.13/transforms/325f6e2ce79baa5ff418a02e46f55ca6/transformed/ui-backhandler-debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e2d19391d12df0d6eda87fb5daaa04d1/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/e2d19391d12df0d6eda87fb5daaa04d1/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/1c68c82143c4e281efdaa1a5d2ed2c4d/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/1c68c82143c4e281efdaa1a5d2ed2c4d/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/ffd28d005552ff9e64e447bd1411ee7f/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/ffd28d005552ff9e64e447bd1411ee7f/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/b98eaa50d208fd5012ebbc07d7033a1c/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/b98eaa50d208fd5012ebbc07d7033a1c/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/57c03e81e0aa4382a243ef9898ba4b25/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/57c03e81e0aa4382a243ef9898ba4b25/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/f8b2c81919b2ba1081791b56cd363f95/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/f8b2c81919b2ba1081791b56cd363f95/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/58527ebf5e9022a0b8860d337bac9e1f/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/58527ebf5e9022a0b8860d337bac9e1f/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/760dc1bf703cb8c155fd26a3ac1f2b42/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/760dc1bf703cb8c155fd26a3ac1f2b42/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material:1.0.0] /home/peon/.gradle/caches/8.13/transforms/fc953ad69d1245a1d419f3c53d71ba97/transformed/material-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material:material:1.0.0] /home/peon/.gradle/caches/8.13/transforms/fc953ad69d1245a1d419f3c53d71ba97/transformed/material-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/peon/.gradle/caches/8.13/transforms/38579e1db526e04d064a35b56ee7073b/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /home/peon/.gradle/caches/8.13/transforms/38579e1db526e04d064a35b56ee7073b/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/9973b06611975190f57e7e90b894e63e/transformed/koin-core-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-core-viewmodel-android:4.1.0] /home/peon/.gradle/caches/8.13/transforms/9973b06611975190f57e7e90b894e63e/transformed/koin-core-viewmodel-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/peon/.gradle/caches/8.13/transforms/2cfa665a776f0a6e272a0e2969d2bcad/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/peon/.gradle/caches/8.13/transforms/2cfa665a776f0a6e272a0e2969d2bcad/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/peon/.gradle/caches/8.13/transforms/02e91d12d7956a3a97292165c53335c7/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/peon/.gradle/caches/8.13/transforms/02e91d12d7956a3a97292165c53335c7/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/peon/.gradle/caches/8.13/transforms/f94c242bd21488a71447e7a5525a818d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/peon/.gradle/caches/8.13/transforms/f94c242bd21488a71447e7a5525a818d/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/peon/.gradle/caches/8.13/transforms/8520a8111b2e813a2ded99031e78658f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/peon/.gradle/caches/8.13/transforms/8520a8111b2e813a2ded99031e78658f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/peon/.gradle/caches/8.13/transforms/1408c330a62cb81fc7dde2d68a38a7f2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/peon/.gradle/caches/8.13/transforms/1408c330a62cb81fc7dde2d68a38a7f2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/peon/.gradle/caches/8.13/transforms/1706bab26742132c41b0308dbcd17fb2/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/peon/.gradle/caches/8.13/transforms/1706bab26742132c41b0308dbcd17fb2/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/peon/.gradle/caches/8.13/transforms/40683bad0295d2dc9b0fe067e97029c2/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/peon/.gradle/caches/8.13/transforms/40683bad0295d2dc9b0fe067e97029c2/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/peon/.gradle/caches/8.13/transforms/e60c0329c0ef4f8ccfe5018c0b3e5f57/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/peon/.gradle/caches/8.13/transforms/e60c0329c0ef4f8ccfe5018c0b3e5f57/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/peon/.gradle/caches/8.13/transforms/963f04320cea11ca56a803a95aa7b983/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.0] /home/peon/.gradle/caches/8.13/transforms/963f04320cea11ca56a803a95aa7b983/transformed/savedstate-ktx-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/peon/.gradle/caches/8.13/transforms/e913e73262eef2cabda40a3a13b1ea62/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.0] /home/peon/.gradle/caches/8.13/transforms/e913e73262eef2cabda40a3a13b1ea62/transformed/savedstate-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/peon/.gradle/caches/8.13/transforms/eea338c020e78bb31be261f9d836ef6e/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /home/peon/.gradle/caches/8.13/transforms/eea338c020e78bb31be261f9d836ef6e/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/peon/.gradle/caches/8.13/transforms/b36a3688b6e6d6799ff6b82d2f632aaf/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/peon/.gradle/caches/8.13/transforms/b36a3688b6e6d6799ff6b82d2f632aaf/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/peon/.gradle/caches/8.13/transforms/1a8c432e2a5b83fcc748e32ca83cc8ce/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/peon/.gradle/caches/8.13/transforms/1a8c432e2a5b83fcc748e32ca83cc8ce/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/peon/.gradle/caches/8.13/transforms/fdcfca642363711bfc3fba93c79eef85/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/peon/.gradle/caches/8.13/transforms/fdcfca642363711bfc3fba93c79eef85/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d8bf8a02c1334a4fad099ea754f7eb82/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d8bf8a02c1334a4fad099ea754f7eb82/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d71fd5ff654c1c69778cf4f702003375/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d71fd5ff654c1c69778cf4f702003375/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d00e4f296516ad956304074f1d52bba2/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/d00e4f296516ad956304074f1d52bba2/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/371d10796b6651f6dbf577ac9f38e7b3/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/371d10796b6651f6dbf577ac9f38e7b3/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e8a90a0a67ffd867a79be39defe825f7/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e8a90a0a67ffd867a79be39defe825f7/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /home/peon/.gradle/caches/8.13/transforms/04e05012e722482214602e5359d540e5/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /home/peon/.gradle/caches/8.13/transforms/04e05012e722482214602e5359d540e5/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /home/peon/.gradle/caches/8.13/transforms/a50c18772e136a4f650a4ccb985296aa/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /home/peon/.gradle/caches/8.13/transforms/a50c18772e136a4f650a4ccb985296aa/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /home/peon/.gradle/caches/8.13/transforms/47b796894073d87f35497fa475d32aae/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /home/peon/.gradle/caches/8.13/transforms/47b796894073d87f35497fa475d32aae/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e58c65448ec43c769be8e70f58815bde/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/e58c65448ec43c769be8e70f58815bde/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/118843042bdbc31eaa83336df10289f5/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/118843042bdbc31eaa83336df10289f5/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/81dcf0325c5616aef71ac57302283913/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.9.1] /home/peon/.gradle/caches/8.13/transforms/81dcf0325c5616aef71ac57302283913/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/aaab6ea7329f8eed1c3f13ebe59d3b51/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/aaab6ea7329f8eed1c3f13ebe59d3b51/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/peon/.gradle/caches/8.13/transforms/d5b4cc073eec0f31f7cc5e431d1de76b/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /home/peon/.gradle/caches/8.13/transforms/d5b4cc073eec0f31f7cc5e431d1de76b/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/peon/.gradle/caches/8.13/transforms/d3c6008573a88ae382fee23c7c9283d8/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.10.1] /home/peon/.gradle/caches/8.13/transforms/d3c6008573a88ae382fee23c7c9283d8/transformed/activity-compose-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/5791480ab8a8b6e1ab24e412cbcb51c9/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/5791480ab8a8b6e1ab24e412cbcb51c9/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/b8f5895cc6ba07fb85d8fdb33d727c13/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/b8f5895cc6ba07fb85d8fdb33d727c13/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/7ae7a9096b11acbd6cc34188ae668917/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/7ae7a9096b11acbd6cc34188ae668917/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/5a777ddfb0e9f35fed0c5f456eb4c021/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /home/peon/.gradle/caches/8.13/transforms/5a777ddfb0e9f35fed0c5f456eb4c021/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [app.cash.sqldelight:android-driver:2.1.0] /home/peon/.gradle/caches/8.13/transforms/5770d8a00e3d809a301349b8e48812c0/transformed/android-driver-2.1.0-debug/AndroidManifest.xml:5:5-44
+MERGED from [app.cash.sqldelight:android-driver:2.1.0] /home/peon/.gradle/caches/8.13/transforms/5770d8a00e3d809a301349b8e48812c0/transformed/android-driver-2.1.0-debug/AndroidManifest.xml:5:5-44
+MERGED from [:shared] /home/peon/junk/pj/pstore/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared] /home/peon/junk/pj/pstore/shared/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.1] /home/peon/.gradle/caches/8.13/transforms/2b9b2e6a0bf43890a05d6ef36eab40e3/transformed/sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.5.1] /home/peon/.gradle/caches/8.13/transforms/2b9b2e6a0bf43890a05d6ef36eab40e3/transformed/sqlite-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.1] /home/peon/.gradle/caches/8.13/transforms/6007deef644f42a49fb2b869cbf46122/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.5.1] /home/peon/.gradle/caches/8.13/transforms/6007deef644f42a49fb2b869cbf46122/transformed/sqlite-framework-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/0122df44e225c46c425fcca08d75fc96/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/0122df44e225c46c425fcca08d75fc96/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/67f714389ee6e84961250be0af820924/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/67f714389ee6e84961250be0af820924/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/peon/.gradle/caches/8.13/transforms/4995a14079f3591f2a4e79830840af64/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/peon/.gradle/caches/8.13/transforms/4995a14079f3591f2a4e79830840af64/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/peon/.gradle/caches/8.13/transforms/79859357bf35e630a38a7642e82ce079/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/peon/.gradle/caches/8.13/transforms/79859357bf35e630a38a7642e82ce079/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/peon/.gradle/caches/8.13/transforms/ca261e24f2e093fcc0de3fc204d00e79/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/peon/.gradle/caches/8.13/transforms/ca261e24f2e093fcc0de3fc204d00e79/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/peon/.gradle/caches/8.13/transforms/f9997437b3f1fdbf8ac2af0cd9e078bc/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/peon/.gradle/caches/8.13/transforms/f9997437b3f1fdbf8ac2af0cd9e078bc/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/peon/.gradle/caches/8.13/transforms/54e890797615cb9a21b0a1972d7c6ca3/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/peon/.gradle/caches/8.13/transforms/54e890797615cb9a21b0a1972d7c6ca3/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/peon/.gradle/caches/8.13/transforms/32d7636963c88d5a3d754156a59317e6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/peon/.gradle/caches/8.13/transforms/32d7636963c88d5a3d754156a59317e6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/peon/.gradle/caches/8.13/transforms/88de7977f3513a26fced0b2c5fc3878f/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/peon/.gradle/caches/8.13/transforms/88de7977f3513a26fced0b2c5fc3878f/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/peon/.gradle/caches/8.13/transforms/aadae89d334cc3ff897a3103ed2522dc/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/peon/.gradle/caches/8.13/transforms/aadae89d334cc3ff897a3103ed2522dc/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/peon/junk/pj/pstore/composeApp/src/androidMain/AndroidManifest.xml
+provider#org.jetbrains.compose.resources.AndroidContextProvider
+ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:8:9-13:20
+	android:enabled
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:11:13-35
+	android:authorities
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:10:13-84
+	android:exported
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:12:13-37
+	android:name
+		ADDED from [org.jetbrains.compose.components:components-resources-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/d11318569d6969abcf5f5339806a2c4c/transformed/library-release/AndroidManifest.xml:9:13-82
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/760dc1bf703cb8c155fd26a3ac1f2b42/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/760dc1bf703cb8c155fd26a3ac1f2b42/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /home/peon/.gradle/caches/8.13/transforms/760dc1bf703cb8c155fd26a3ac1f2b42/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/peon/.gradle/caches/8.13/transforms/f9997437b3f1fdbf8ac2af0cd9e078bc/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/peon/.gradle/caches/8.13/transforms/f9997437b3f1fdbf8ac2af0cd9e078bc/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3552f846822ce9ab8cc0d64132f955fe/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#org.regrv.pstore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#org.regrv.pstore.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/peon/.gradle/caches/8.13/transforms/e8c4997d4fbc344ab17c352f6c25df8e/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /home/peon/.gradle/caches/8.13/transforms/70eb3bd98c4262d5000391c9df42d5c8/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/peon/.gradle/caches/8.13/transforms/3a54acd5746a1362cf376ae71c27f1d0/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
